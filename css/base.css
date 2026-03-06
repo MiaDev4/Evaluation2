@@ -1,0 +1,12 @@
+/* <weight>: Use a value from 100 to 900
+ <uniquifier>: Use a unique and descriptive class name*/
+
+body {
+  font-family: "Inter", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}

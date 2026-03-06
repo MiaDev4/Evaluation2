@@ -1,0 +1,17 @@
+.header {
+  margin-bottom: 40px;
+  background-color: #ffffff;
+}
+.navbar-collapse {
+  justify-content: flex-end;
+  width: 596.1199951171875;
+  height: 14;
+  top: 43px;
+  left: 654px;
+  opacity: 1;
+  gap: 31px;
+}
+
+.nav-item {
+  color: #000;
+}
